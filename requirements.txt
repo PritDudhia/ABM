@@ -1,8 +1,6 @@
-mesa
 streamlit==1.39.0
 numpy
 pandas
 matplotlib
 seaborn
-mesa
-mesa
+mesa==1.2.1
